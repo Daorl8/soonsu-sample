@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>순수왁싱 SOONSU WAXING | 울산 남구 슈가링왁싱 · 임산부 · 웨딩 브라질리언 왁싱</title>
-<meta name="description" content="울산 남구 달동 순수왁싱. 슈가링 왁싱 전문 · 임산부 브라질리언 왁싱 · 저자극 웨딩왁싱 · 남자 / 여자 모든 부위 왁싱 · 매일 11:00 - 22:00 · 조조/심야 예약 가능." />
+<meta name="description" content="울산 남구 순수왁싱. 슈가링 왁싱 전문 · 임산부 브라질리언 왁싱 · 저자극 웨딩왁싱 · 남자 / 여자 모든 부위 왁싱 · 매일 11:00 - 22:00 · 조조/심야 예약 가능." />
 <link rel="canonical" href="https://soonsu-sample.lgt3232.workers.dev/" />
 <meta name="theme-color" content="#FAFAFA" />
 <meta property="og:type" content="website" />
@@ -35,14 +35,14 @@
   "sameAs": ["https://www.instagram.com/soonsu_waxing_", "https://m.place.naver.com/place/1671704348/home"]
 }
 </script>
-<link rel="preload" as="font" type="font/woff2" href="ss-pretendard-v01.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="ss-pretendard-v02.woff2" crossorigin />
 <link rel="preload" as="font" type="font/woff2" href="ss-fraunces-v01.woff2" crossorigin />
 <script>document.documentElement.className+=' js';</script>
 <style>
 @font-face{ font-family:"SS Display"; font-style:normal; font-weight:800; font-display:swap; src:url("ss-fraunces-v01.woff2") format("woff2"); }
 @font-face{ font-family:"SS Mono"; font-style:normal; font-weight:400; font-display:swap; src:url("ss-mono-v01.woff2") format("woff2"); }
 @font-face{ font-family:"SS Mono"; font-style:normal; font-weight:700; font-display:swap; src:url("ss-mono-b-v01.woff2") format("woff2"); }
-@font-face{ font-family:"SS Sans"; font-style:normal; font-weight:400 800; font-display:swap; src:url("ss-pretendard-v01.woff2") format("woff2"); }
+@font-face{ font-family:"SS Sans"; font-style:normal; font-weight:400 800; font-display:swap; src:url("ss-pretendard-v02.woff2") format("woff2"); }
 
 /* 순수왁싱 · "Sticker Zine" (v0.1) — 사장님 요청 「블랙&화이트 키치」 + 로고(검은 하트 · 흰 soonsu · ✦) → 흰 종이 바탕 · 검은 굵은 글씨 · 기운 스티커 라벨 · 체커 띠 · ✦ 반짝이 · Fraunces 800(v0.2.1 롤백) + Space Mono + Pretendard · 흑백만(R=G=B) · 모서리 2px */
 :root{
@@ -119,6 +119,7 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
 .hero .d4{ width:18px; height:18px; top:16%; right:28%; }
 .hero h1{ margin-top:clamp(18px,3vw,28px); font-family:var(--display); font-weight:800; font-size:clamp(2.5rem,8.8vw,6.2rem); line-height:.95; letter-spacing:-.02em; }
 .hero .cap{ margin-top:10px; font-family:var(--mono); font-weight:700; font-size:clamp(.82rem,1.8vw,1rem); letter-spacing:.14em; }
+.hero .cap.kr{ font-family:var(--sans); font-weight:800; font-size:clamp(1rem,2vw,1.15rem); letter-spacing:.32em; }
 .hero .kname{ margin-top:18px; font-weight:800; font-size:1.1rem; }
 .hero .tags{ display:flex; flex-wrap:wrap; justify-content:center; gap:12px 14px; margin-top:20px; }
 .hero .tags .stk{ text-transform:none; font-family:var(--sans); font-weight:800; font-size:.86rem; letter-spacing:0; }
@@ -230,7 +231,6 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
   .quick{ display:none; }
   .site-foot{ padding-bottom:52px; }
   .ba{ grid-template-columns:repeat(3,minmax(0,1fr)); }
-  .specs{ grid-template-columns:repeat(4,minmax(0,1fr)); }
   .visit .grid{ grid-template-columns:minmax(0,5fr) minmax(0,6fr); gap:44px; }
   .mapframe{ height:480px; }
 }
@@ -248,6 +248,8 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
   .nav a:not(.btn){ display:none; }
 }
 @media (max-width:899.98px) and (max-height:700px){
+  .hero .d2{ top:5%; right:10%; }
+  .hero .d3{ display:none; }
   .hero .wrap{ padding-top:20px; padding-bottom:36px; }
   .hero .mark{ width:clamp(110px,32vw,200px); }
   .hero h1{ margin-top:12px; }
@@ -256,6 +258,7 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
   .hero .tags{ order:6; margin-top:22px; }
 }
 @media (max-width:479.98px){
+  .hero .d3{ display:none; }
   .hero .btns{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; width:100%; }
   .hero .btn.main{ grid-column:1 / -1; }
   .hero .btn:not(.main){ padding:.55em .4em; font-size:.86rem; }
@@ -272,10 +275,12 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
   .quick a{ font-size:.84rem; }
   .hero .tags .stk{ font-size:.8rem; }
 }
+@media (min-width:1100px){ .specs{ grid-template-columns:repeat(4,minmax(0,1fr)); } }
 @media (max-height:500px){ .snav{ display:none; } }
 @media print{
   .js .reveal{ opacity:1; transform:none; transition:none; }
-  .quick, .site-head, }
+  .quick, .site-head{ display:none; }
+}
 </style>
 </head>
 <body>
@@ -307,7 +312,7 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
     <div class="wrap">
       <img class="mark" src="ss-logo-v01.png" alt="순수왁싱 로고 · 검은 하트 안에 soonsu" width="720" height="671" />
       <h1 id="hero-h" lang="en">SOONSU WAXING</h1>
-      <p class="cap" lang="en">SUGARING WAXING</p>
+      <p class="cap kr">순수왁싱</p>
       <p class="kname">슈가링 왁싱 전문 <span class="nw">'SOONSU WAXING'</span></p>
       <ul class="tags">
         <li class="stk tl">임산부 브라질리언 왁싱 전문</li>
@@ -333,7 +338,7 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
       </div>
       <div class="cares">
         <div class="care reveal"><span class="en" lang="en">EWG ALL GREEN</span><h3>피부에 닿는 모든 제품 EWG 올그린 <span class="nw">등급을 사용</span></h3><small>[ 미스트 / 파우더 / 진정겔 / <span class="nw">진정수분크림 ]</span></small></div>
-        <div class="care reveal"><span class="en" lang="en">HYGIENE</span><h3>철저한 위생관리</h3><small>[ 1인 1기구 1소독 / 관리용 제품 일회용 <span class="nw">사용]</span></small></div>
+        <div class="care reveal"><span class="en" lang="en">HYGIENE</span><h3>철저한 위생관리</h3><small>[ 1인 1기구 1소독 / 관리용 제품 <span class="nw">일회용 사용]</span></small></div>
         <div class="care reveal"><span class="en" lang="en">CONSULTING</span><h3>시술 전/후 자세한 상담으로 정확한 <span class="nw">왁싱의 이해</span></h3><small>[ 시술 전후 주의사항 / 관리방법 / <span class="nw">왁싱주기 등 ]</span></small></div>
       </div>
     </div>
@@ -422,8 +427,8 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
       <div class="specs">
         <div class="spec reveal"><svg class="heart" aria-hidden="true"><use href="#i-heart"/></svg><h3>임산부 브라질리언 <span class="nw">왁싱 전문</span></h3><p>저자극 임산부 왁싱 전문</p></div>
         <div class="spec reveal"><svg class="heart" aria-hidden="true"><use href="#i-heart"/></svg><h3>저자극 웨딩왁싱 전문</h3><p>피부타입별 웨딩왁싱 전문</p></div>
-        <div class="spec reveal"><svg class="heart" aria-hidden="true"><use href="#i-heart"/></svg><h3>남자 / 여자 모든 부위 <span class="nw">왁싱 가능</span></h3><p>100% 1인 예약제 / <span class="nw">조조, 심야 가능</span></p></div>
-        <div class="spec reveal"><svg class="heart" aria-hidden="true"><use href="#i-heart"/></svg><h3>레드오션에서 소형샵 살아남기 <span class="nw">노하우 전수</span></h3><p>[시술관련 문의/수강 문의]</p><a class="btn" href="https://pf.kakao.com/_xgTUxkb" target="_blank" rel="noopener">카톡채널</a></div>
+        <div class="spec reveal"><svg class="heart" aria-hidden="true"><use href="#i-heart"/></svg><h3>남자 / 여자 모든 부위 <span class="nw">왁싱 가능</span></h3></div>
+        <div class="spec reveal"><svg class="heart" aria-hidden="true"><use href="#i-heart"/></svg><h3>레드오션에서 소형샵 살아남기 <span class="nw">노하우 전수</span></h3><p>[왁싱 창업반]</p><a class="btn" href="https://pf.kakao.com/_xgTUxkb" target="_blank" rel="noopener">카톡채널</a></div>
       </div>
     </div>
   </section>

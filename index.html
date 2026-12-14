@@ -44,7 +44,7 @@
 @font-face{ font-family:"SS Mono"; font-style:normal; font-weight:700; font-display:swap; src:url("ss-mono-b-v01.woff2") format("woff2"); }
 @font-face{ font-family:"SS Sans"; font-style:normal; font-weight:400 800; font-display:swap; src:url("ss-pretendard-v01.woff2") format("woff2"); }
 
-/* 순수왁싱 · "Sticker Zine" (v0.1) — 사장님 요청 「블랙&화이트 키치」 + 로고(검은 하트 · 흰 soonsu · ✦) → 흰 종이 바탕 · 검은 굵은 글씨 · 기운 스티커 라벨 · 체커 띠 · 흐르는 띠 · ✦ 반짝이 · Fraunces 800 + Space Mono + Pretendard · 흑백만(R=G=B) · 모서리 2px */
+/* 순수왁싱 · "Sticker Zine" (v0.1) — 사장님 요청 「블랙&화이트 키치」 + 로고(검은 하트 · 흰 soonsu · ✦) → 흰 종이 바탕 · 검은 굵은 글씨 · 기운 스티커 라벨 · 체커 띠 · ✦ 반짝이 · Fraunces 800(v0.2.1 롤백) + Space Mono + Pretendard · 흑백만(R=G=B) · 모서리 2px */
 :root{
   --paper:#FAFAFA;
   --ink:#111111;
@@ -97,13 +97,8 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
 .snav::-webkit-scrollbar{ display:none; }
 .snav a{ flex:none; }
 
-/* 체커 · 흐르는 띠 */
+/* 체커 띠 */
 .checker{ height:24px; background:conic-gradient(var(--ink) 90deg,#FFFFFF 90deg 180deg,var(--ink) 180deg 270deg,#FFFFFF 270deg) 0 0/24px 24px; border-top:2px solid var(--ink); border-bottom:2px solid var(--ink); }
-.mq{ overflow:hidden; background:var(--ink); color:#FFFFFF; border-bottom:2px solid var(--ink); }
-.mq .track{ display:flex; width:max-content; animation:mq 28s linear infinite; will-change:transform; }
-.mq span{ flex:none; display:block; padding:12px 0; font-family:var(--mono); font-weight:700; font-size:.95rem; letter-spacing:.1em; white-space:nowrap; }
-.mq .mqs{ display:inline-block; width:14px; height:14px; margin:0 18px; vertical-align:-1px; }
-@keyframes mq{ to{ transform:translate3d(-50%,0,0); } }
 
 /* 공통 제목 */
 .sec{ padding:clamp(64px,9vw,120px) 0; }
@@ -280,8 +275,7 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
 @media (max-height:500px){ .snav{ display:none; } }
 @media print{
   .js .reveal{ opacity:1; transform:none; transition:none; }
-  .quick, .site-head, .mq{ display:none; }
-}
+  .quick, .site-head, }
 </style>
 </head>
 <body>
@@ -329,7 +323,6 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
   </section>
 
   <div class="checker" aria-hidden="true"></div>
-  <div class="mq" aria-hidden="true"><div class="track" lang="en"><span>SUGARING WAXING<svg class="mqs"><use href="#i-spark"/></svg>SOONSU<svg class="mqs"><use href="#i-spark"/></svg>BRAZILIAN<svg class="mqs"><use href="#i-spark"/></svg>PREGNANT<svg class="mqs"><use href="#i-spark"/></svg>WEDDING<svg class="mqs"><use href="#i-spark"/></svg>ULSAN<svg class="mqs"><use href="#i-spark"/></svg></span><span>SUGARING WAXING<svg class="mqs"><use href="#i-spark"/></svg>SOONSU<svg class="mqs"><use href="#i-spark"/></svg>BRAZILIAN<svg class="mqs"><use href="#i-spark"/></svg>PREGNANT<svg class="mqs"><use href="#i-spark"/></svg>WEDDING<svg class="mqs"><use href="#i-spark"/></svg>ULSAN<svg class="mqs"><use href="#i-spark"/></svg></span><span>SUGARING WAXING<svg class="mqs"><use href="#i-spark"/></svg>SOONSU<svg class="mqs"><use href="#i-spark"/></svg>BRAZILIAN<svg class="mqs"><use href="#i-spark"/></svg>PREGNANT<svg class="mqs"><use href="#i-spark"/></svg>WEDDING<svg class="mqs"><use href="#i-spark"/></svg>ULSAN<svg class="mqs"><use href="#i-spark"/></svg></span><span>SUGARING WAXING<svg class="mqs"><use href="#i-spark"/></svg>SOONSU<svg class="mqs"><use href="#i-spark"/></svg>BRAZILIAN<svg class="mqs"><use href="#i-spark"/></svg>PREGNANT<svg class="mqs"><use href="#i-spark"/></svg>WEDDING<svg class="mqs"><use href="#i-spark"/></svg>ULSAN<svg class="mqs"><use href="#i-spark"/></svg></span></div></div>
 
   <section class="sec" id="care" aria-labelledby="ca-h">
     <div class="wrap">
